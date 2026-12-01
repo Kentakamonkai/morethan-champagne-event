@@ -140,7 +140,8 @@
     const ids = {top:"top-label",eyebrow:"eyebrow",headline:"headline",intro:"intro",cta:"cta-label",availability:"availability",credit:"credit",houseEyebrow:"house-eyebrow",houseTitle:"house-title",houseCopy:"house-copy",tasteTitle:"taste-title",tasteCopy:"taste-copy",craftTitle:"craft-title",craftCopy:"craft-copy",placeTitle:"place-title",placeCopy:"place-copy",challengeEyebrow:"challenge-eyebrow",challengeTitle:"challenge-title",challengeCopy:"challenge-copy",challengeNote:"challenge-note",closingEyebrow:"closing-eyebrow",closingTitle:"closing-title",closingCopy:"closing-copy",closingCta:"closing-cta",footer:"footer-line",footerBrand:"footer-brand"};
     for(const [key,id] of Object.entries(ids)){const el=document.getElementById(id);if(el)el.innerHTML=dict[key]||copy.en[key]||""}
     document.documentElement.lang = lang;
-    document.title = ({ja:"特別なシャンパーニュ体験 — Morethan",fr:"Un moment de Champagne — Morethan",es:"Un momento de Champagne — Morethan",it:"Un momento di Champagne — Morethan",de:"Ein Champagnermoment — Morethan",pt:"Um momento de Champagne — Morethan"})[lang] || "A Rare Champagne Moment — Morethan";
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = ({ja:"特別なシャンパーニュ体験 — Morethan",fr:"Un moment de Champagne — Morethan",es:"Un momento de Champagne — Morethan",it:"Un momento di Champagne — Morethan",de:"Ein Champagnermoment — Morethan",pt:"Um momento de Champagne — Morethan",nl:"Een bijzonder champagnemoment — Morethan",vi:"Khoảnh khắc Champagne — Morethan",th:"ช่วงเวลาพิเศษกับแชมเปญ — Morethan",id:"Momen Champagne Istimewa — Morethan",ar:"لحظة مميزة مع الشمبانيا — Morethan",hi:"शैम्पेन का खास पल — Morethan",ru:"Особенный момент с шампанским — Morethan"})[lang] || "A Rare Champagne Moment — Morethan";
   </script>
 </body>
 </html>
