@@ -59,16 +59,26 @@
     <section class="shell hero">
       <div class="copy">
         <div class="eyebrow" id="eyebrow">A RARE CHAMPAGNE MOMENT</div>
-        <h1 id="headline">A little moment.<br><span>Something exceptional.</span></h1>
+        <h1 id="headline">Your glass could help our whole team win.<br><span>¥10,000 each.</span></h1>
         <div class="rule"></div>
-        <p class="intro" id="intro">Discover Champagne Vincent d’Astrée Brut Assemblage, a French champagne selected for a special, limited-time experience at Morethan.</p>
-        <a class="cta" href="#discover"><span id="cta-label">DISCOVER THE CHAMPAGNE</span><span class="arrow">↗</span></a>
+        <p class="intro" id="intro">If Morethan finishes first in the sales challenge, every member of our team will receive ¥10,000. Your glass can help us get there.</p>
+        <a class="cta" href="#challenge"><span id="cta-label">ASK FOR A GLASS</span><span class="arrow">↗</span></a>
         <p class="fine" id="availability">Available for a limited time at Morethan, Tokyo.</p>
       </div>
       <div class="bottle-wrap">
         <div class="bottle-halo"></div>
         <img class="bottle" src="https://m2.vincentdastree.com/1580-large_default/xbrut-premier-cru.jpg.pagespeed.ic.9yoUwOYJ4e.png" alt="Champagne Vincent d’Astrée Brut Assemblage bottle" fetchpriority="high">
         <div class="image-credit" id="credit">Bottle image: Champagne Vincent d’Astrée</div>
+      </div>
+    </section>
+    <section class="section" id="challenge">
+      <div class="shell">
+        <div class="reward">
+          <div class="eyebrow" id="challenge-eyebrow">YOUR GLASS MAKES A DIFFERENCE</div>
+          <div class="reward-amount">¥10,000</div>
+          <p id="challenge-note">A glass counts as 1 point; a bottle counts as 3 points. If Morethan finishes first, every team member receives ¥10,000.</p>
+          <p class="small" id="challenge-note">The reward depends on the final result of the challenge and is not guaranteed.</p>
+        </div>
       </div>
     </section>
     <section class="section" id="discover">
@@ -82,17 +92,6 @@
           <article class="detail"><div class="num">01</div><h3 id="taste-title">Fruit &amp; finesse</h3><p id="taste-copy">Expressive aromas of yellow fruits and white flowers, with delicate brioche notes.</p></article>
           <article class="detail"><div class="num">02</div><h3 id="craft-title">Carefully crafted</h3><p id="craft-copy">A blend of Meunier and Chardonnay, aged for at least three years in the house’s historic cellars.</p></article>
           <article class="detail"><div class="num">03</div><h3 id="place-title">Pierry · Champagne</h3><p id="place-copy">A winegrowing heritage rooted in the Premier Cru terroir of Pierry.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="shell">
-        <div class="reward">
-          <div class="eyebrow" id="challenge-eyebrow">A LITTLE SUPPORT GOES A LONG WAY</div>
-          <h2 id="challenge-title">Your glass could make our team’s day.</h2>
-          <div class="reward-amount">¥10,000</div>
-          <p id="challenge-copy">During this special event, participating restaurants in Japan are taking part in a sales challenge. If Morethan finishes in first place, each member of our team will receive ¥10,000.</p>
-          <p class="small" id="challenge-note">A glass counts as 1 point; a bottle counts as 3 points. The reward depends on the final result of the challenge and is not guaranteed.</p>
         </div>
       </div>
     </section>
@@ -137,7 +136,7 @@
     }
     const lang = detectLanguage();
     const dict = copy[lang] || copy.en;
-    const ids = {top:"top-label",eyebrow:"eyebrow",headline:"headline",intro:"intro",cta:"cta-label",availability:"availability",credit:"credit",houseEyebrow:"house-eyebrow",houseTitle:"house-title",houseCopy:"house-copy",tasteTitle:"taste-title",tasteCopy:"taste-copy",craftTitle:"craft-title",craftCopy:"craft-copy",placeTitle:"place-title",placeCopy:"place-copy",challengeEyebrow:"challenge-eyebrow",challengeTitle:"challenge-title",challengeCopy:"challenge-copy",challengeNote:"challenge-note",closingEyebrow:"closing-eyebrow",closingTitle:"closing-title",closingCopy:"closing-copy",closingCta:"closing-cta",footer:"footer-line",footerBrand:"footer-brand"};
+    const ids = {top:"top-label",eyebrow:"eyebrow",headline:"challengeTitle",intro:"challengeCopy",cta:"closingCta",availability:"availability",credit:"credit",houseEyebrow:"house-eyebrow",houseTitle:"house-title",houseCopy:"house-copy",tasteTitle:"taste-title",tasteCopy:"taste-copy",craftTitle:"craft-title",craftCopy:"craft-copy",placeTitle:"place-title",placeCopy:"place-copy",challengeEyebrow:"challenge-eyebrow",closingEyebrow:"closing-eyebrow",closingTitle:"closing-title",closingCopy:"closing-copy",closingCta:"closing-cta",footer:"footer-line",footerBrand:"footer-brand"};
     for(const [key,id] of Object.entries(ids)){const el=document.getElementById(id);if(el)el.innerHTML=dict[key]||copy.en[key]||""}
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
