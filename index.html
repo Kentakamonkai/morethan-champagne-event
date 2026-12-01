@@ -26,8 +26,8 @@
     .intro p:last-child{margin-bottom:0}
     .intro strong{color:var(--gold2);font-weight:700}
     .rule{height:1px;width:38px;background:var(--gold);margin:13px 0}
-    .bottle-wrap{display:flex;justify-content:center;align-items:flex-start;width:100%;padding-top:12px}
-    .bottle{display:block;position:relative;width:100%;height:auto;max-height:310px;object-fit:contain;filter:none;mix-blend-mode:normal}
+    .bottle-wrap{position:relative;display:block;width:100%;min-height:300px;padding-top:0}
+    .bottle{display:block;position:relative;width:175%;max-width:none;height:auto;max-height:none;margin-left:-37.5%;object-fit:contain;filter:none;mix-blend-mode:normal}.bottle-wrap:after{content:"";position:absolute;z-index:2;left:5%;top:80.5%;width:29%;height:10%;background:#000;clip-path:polygon(0 0,100% 42%,100% 100%,0 28%);pointer-events:none}
     .section{padding:38px 0;border-top:1px solid var(--line)}
     .section-head{text-align:center;max-width:440px;margin:0 auto 22px}
     h2{font-family:Georgia,"Times New Roman",serif;font-size:29px;font-weight:400;line-height:1.12;margin:10px 0;color:var(--gold2)}
@@ -46,7 +46,7 @@
     .age{margin-top:8px;letter-spacing:.04em}
     html[dir=rtl] .copy{text-align:right}
     html[dir=rtl] .rule{margin-right:0;margin-left:auto}
-    @media(max-width:360px){.shell{width:calc(100% - 20px)}.hero{grid-template-columns:minmax(0,34%) minmax(0,66%);gap:7px;padding-top:24px}.eyebrow{font-size:7px;letter-spacing:.1em}h1{font-size:21px}.intro{font-size:9.5px}.reward-amount{font-size:48px}}
+    @media(max-width:360px){.shell{width:calc(100% - 20px)}.hero{grid-template-columns:minmax(0,36%) minmax(0,64%);gap:7px;padding-top:24px}.bottle-wrap{min-height:250px}.eyebrow{font-size:7px;letter-spacing:.1em}h1{font-size:21px}.intro{font-size:9.5px}.reward-amount{font-size:48px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
@@ -62,7 +62,6 @@
         <h1 id="headline">Your glass could help our whole team win.<br><span>¥10,000 each.</span></h1>
         <div class="rule"></div>
         <div class="intro" id="intro"><p>Morethan is among a select handful of restaurants chosen to offer this exceptional champagne.</p><p>Every glass sold earns 1 point. Every bottle earns 3 points.</p><p>The restaurant with the highest sales wins the challenge — and <strong>every member of its staff receives ¥10,000</strong>, roughly a day’s wages. One glass could help our whole team win.</p></div>
-        <p class="fine" id="availability">Available for a limited time at Morethan, Tokyo.</p>
       </div>
     </section>
     <section class="section" id="challenge">
@@ -123,7 +122,7 @@
     }
     const lang = detectLanguage();
     const dict = copy[lang] || copy.en;
-    const ids = {top:"top-label",eyebrow:"eyebrow",headline:"challengeTitle",intro:"challengeCopy",availability:"availability",credit:"credit",houseEyebrow:"house-eyebrow",houseTitle:"house-title",houseCopy:"house-copy",tasteTitle:"taste-title",tasteCopy:"taste-copy",craftTitle:"craft-title",craftCopy:"craft-copy",placeTitle:"place-title",placeCopy:"place-copy",challengeEyebrow:"challenge-eyebrow",challengeNote:"challenge-note",footer:"footer-line",footerBrand:"footer-brand"};
+    const ids = {top:"top-label",eyebrow:"eyebrow",headline:"challengeTitle",intro:"challengeCopy",credit:"credit",houseEyebrow:"house-eyebrow",houseTitle:"house-title",houseCopy:"house-copy",tasteTitle:"taste-title",tasteCopy:"taste-copy",craftTitle:"craft-title",craftCopy:"craft-copy",placeTitle:"place-title",placeCopy:"place-copy",challengeEyebrow:"challenge-eyebrow",challengeNote:"challenge-note",footer:"footer-line",footerBrand:"footer-brand"};
     for(const [key,id] of Object.entries(ids)){const el=document.getElementById(id);if(el)el.innerHTML=dict[key]||copy.en[key]||""}
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
