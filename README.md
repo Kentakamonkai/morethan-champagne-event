@@ -4,8 +4,9 @@ A lightweight, mobile-first landing page for the Champagne Vincent d’Astrée B
 
 ## Features
 - Automatically detects the visitor's browser language.
-- Japanese, English, French, Simplified Chinese, Traditional Chinese and Korean.
-- English fallback for unsupported languages.
+- Japanese, English, French, Spanish, Italian, German, Portuguese, Dutch, Vietnamese, Thai, Indonesian, Arabic, Hindi, Russian, Simplified Chinese, Traditional Chinese and Korean.
+- English fallback for languages not yet translated.
+- Right-to-left document direction for Arabic.
 - Responsive premium dark-and-gold design.
 - Official Champagne Vincent d’Astrée product image.
 - Clearly states the conditional ¥10,000-per-team-member prize and event scoring (1 point per glass, 3 per bottle).
