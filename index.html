@@ -27,7 +27,7 @@
     .intro strong{color:var(--gold2);font-weight:700}
     .rule{height:1px;width:38px;background:var(--gold);margin:13px 0}
     .bottle-wrap{position:relative;display:block;width:100%;height:410px;overflow:hidden;background:#f4f1e8;border-radius:2px}
-    .bottle{display:block;position:absolute;top:0;left:50%;width:410px;height:410px;max-width:none;transform:translateX(-50%);object-fit:cover;filter:none;mix-blend-mode:normal}.bottle.fallback{clip-path:polygon(0 0,100% 0,100% 100%,40% 100%,40% 80%,0 80%)}.bottle-wrap.fallback{background:#090a09}
+    .bottle{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;transform:none;object-fit:cover;object-position:36% center;filter:none;mix-blend-mode:normal}
     .section{padding:38px 0;border-top:1px solid var(--line)}
     .section-head{text-align:center;max-width:440px;margin:0 auto 22px}
     h2{font-family:Georgia,"Times New Roman",serif;font-size:29px;font-weight:400;line-height:1.12;margin:10px 0;color:var(--gold2)}
@@ -46,7 +46,7 @@
     .age{margin-top:8px;letter-spacing:.04em}
     html[dir=rtl] .copy{text-align:right}
     html[dir=rtl] .rule{margin-right:0;margin-left:auto}
-    @media(max-width:360px){.shell{width:calc(100% - 20px)}.hero{grid-template-columns:minmax(0,38%) minmax(0,62%);gap:7px;padding-top:24px}.bottle-wrap{height:360px}.bottle{width:360px;height:360px}.eyebrow{font-size:7px;letter-spacing:.1em}h1{font-size:21px}.intro{font-size:9.5px}.reward-amount{font-size:48px}}
+    @media(max-width:360px){.shell{width:calc(100% - 20px)}.hero{grid-template-columns:minmax(0,38%) minmax(0,62%);gap:7px;padding-top:24px}.bottle-wrap{height:360px}.eyebrow{font-size:7px;letter-spacing:.1em}h1{font-size:21px}.intro{font-size:9.5px}.reward-amount{font-size:48px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
@@ -55,7 +55,7 @@
   <main>
     <section class="shell hero">
       <div class="bottle-wrap">
-        <img class="bottle" src="https://www.lilovino.com/7983-thickbox_default/champagne-vincent-d-astree-brut-premier-cru.jpg" alt="Champagne Vincent d’Astrée Brut Assemblage bottle" fetchpriority="high" onerror="this.onerror=null;this.classList.add('fallback');this.parentElement.classList.add('fallback');this.src='https://m2.vincentdastree.com/1580-large_default/xbrut-premier-cru.jpg.pagespeed.ic.9yoUwOYJ4e.png'">
+        <img class="bottle" src="./champagne-hero.webp" alt="Champagne bottle in a warmly lit, elegant setting" fetchpriority="high">
       </div>
       <div class="copy">
         <div class="eyebrow" id="eyebrow">YOUR GLASS MAKES A DIFFERENCE</div>
